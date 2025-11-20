@@ -12,10 +12,7 @@ body {
   
 .container {
     /* This container now just centers the card */
-    background-color: transparent; 
-    margin: 0; 
-    padding: 0;
-    box-sizing: border-box;
+    
 }
 
 .card {
@@ -25,17 +22,9 @@ body {
     border-radius: 20px; /* Rounded corners */
     padding: 16px; /* Inner padding around all content */
     text-align: center;
-    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1); /* Soft shadow */
     box-sizing: border-box;
 }
 
-.card-image {
-    /* Keep centering for the image container, but ensure it respects the card width */
-    display: block; 
-    /* Add a small radius to the image container if needed for styling */
-    border-radius: 10px;
-    overflow: hidden; /* Important for making the image corners round */
-}
 
 .card-image img {
     width: 100%; /* Make the image fill the *16px-padded* width of the card */
