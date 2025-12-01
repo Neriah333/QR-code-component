@@ -17,7 +17,7 @@ body {
 
 .card {
     /* Define the size and appearance of the white card */
-    width: 320px; /* Set a specific, small width */
+    width: 350px; /* Set a specific, small width */
     background-color: hsl(0, 0%, 100%); /* Set the white background here */
     border-radius: 20px; /* Rounded corners */
     padding: 16px; /* Inner padding around all content */
