@@ -1,63 +1,49 @@
-body {
-    /* Set the background for the entire page */
-    background-color: hsl(212, 45%, 89%); 
+* {
     margin: 0;
-    min-height: 100vh;
-    
-    /* Use flexbox to center the .container (which is now just a centering wrapper) */
-    display: flex;
-    justify-content: center; /* Center horizontally */
-    align-items: center; /* Center vertically */
-}
-  
-.container {
-    /* This container now just centers the card */
-    
-}
-
-.card {
-    /* Define the size and appearance of the white card */
-    width: 350px; /* Set a specific, small width */
-    background-color: hsl(0, 0%, 100%); /* Set the white background here */
-    border-radius: 20px; /* Rounded corners */
-    padding: 16px; /* Inner padding around all content */
-    text-align: center;
+    padding: 0;
     box-sizing: border-box;
 }
 
+body {
+    background-color: hsl(212, 45%, 89%);
+}
 
-.card-image img {
-    width: 100%; /* Make the image fill the *16px-padded* width of the card */
-    height: auto; /* Allow height to adjust automatically */
-    border-radius: 10px; 
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    border-radius: 15px;
+    padding: 16px;
+    margin-top: 80px;
+}
+
+.card img {
     display: block;
+    width: 100%;
+    height: auto;
 }
 
-/*
-|--------------------------------------|
-| 4. Content and Typography Styling |
-|--------------------------------------|
-*/
 .card-content {
+    font-family: outfit, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     text-align: center;
-    font-family: 'Outfit', sans-serif;
-    padding: 20px 8px 8px 8px; /* Adjust padding to look balanced */
-}
-
-.card-content h1 {
-    /* Remove display: flex; as it's unnecessary for a title */
-    display: block; 
-    font-size: 22px; 
-    font-weight: 700;
-    color: hsl(218, 44%, 22%); /* Dark blue color */
-    margin: 0 0 16px 0; /* Space below title */
-    line-height: 1.3;
+    margin-top: 16px;
+    padding: 10px;
+    gap: 10px;
 }
 
 .card-content p {
     font-size: 15px;
-    color: hsl(220, 15%, 55%); /* Greyish-blue color */
-    margin: 0;
-    padding: 0 8px;
-    line-height: 1.4;
+    color: hsl(216, 15%, 48%)
 }
+
